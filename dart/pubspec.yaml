@@ -1,6 +1,6 @@
 name: apiverve_patentlookup
 description: "Patent Lookup returns a US patent by number: title, abstract, grant and filing dates, application number, claim count, owner (assignee), primary CPC class and how many later patents cite it. Paid plans add inventors, every CPC classification with its title, the patents it cites and the patents that cite it. Covers 9M+ grants since 1976 (utility, design, plant, reissue), updated weekly from USPTO."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/patentlookup?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/patentlookup-api/tree/main/dart
 
